@@ -1,4 +1,35 @@
-# Ignorar carpetas de caché de Python
+# Python
 __pycache__/
-*.pyc
+*.py[cod]
+*$py.class
+*.so
 .env
+.env.*
+venv/
+env/
+ENV/
+
+# Node / Next.js
+node_modules/
+frontend-web/node_modules/
+.next/
+frontend-web/.next/
+out/
+frontend-web/out/
+build/
+frontend-web/build/
+.vercel
+*.tsbuildinfo
+next-env.d.ts
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
